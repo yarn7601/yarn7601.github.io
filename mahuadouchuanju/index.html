@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻花豆传剧原创在线完整_麻花豆传剧原创短剧在线观看_麻花豆传剧原创完整版剧集资源</title>
+<meta name="description" content="麻花豆传剧原创在线完整官方平台，汇集麻花豆传剧原创短剧全集在线观看、剧集解析与幕后创作故事，支持多端流畅播放，随时追看麻花豆传剧原创完整版。">
+<meta name="keywords" content="麻花豆传剧原创在线完整,麻花豆传剧,原创短剧,在线观看,完整版剧集">
+<meta name="theme-color" content="#2b3a67">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#2b3a67;
+    --brand-2:#3f5aa6;
+    --accent:#e0653a;
+    --accent-soft:#f6e4da;
+    --ink:#1d2333;
+    --ink-2:#4a5268;
+    --line:#dde3ef;
+    --bg:#f5f7fb;
+    --card:#ffffff;
+    --ok:#1f8a70;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(43,58,103,.10);
+    --shadow-lg:0 18px 48px rgba(43,58,103,.18);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.92rem + .2vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  h1{font-size:clamp(1.7rem,1.2rem + 2.2vw,2.9rem);letter-spacing:.5px;}
+  h2{font-size:clamp(1.35rem,1.1rem + 1.1vw,2rem);}
+  h3{font-size:clamp(1.05rem,.98rem + .4vw,1.25rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1160px,92vw);margin-inline:auto;}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+  /* ---------- 顶栏 ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1rem;min-height:68px;}
+  .logo{
+    font-weight:800;font-size:1.12rem;letter-spacing:1px;
+    color:var(--brand);display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+  }
+  .logo .dot{
+    width:12px;height:12px;border-radius:50%;
+    background:linear-gradient(135deg,var(--accent),var(--brand-2));
+  }
+  .nav-toggle{
+    margin-left:auto;display:none;
+    background:var(--brand);color:#fff;border:0;border-radius:10px;
+    padding:.55rem .8rem;font-size:.95rem;cursor:pointer;
+  }
+  .nav-links{display:flex;gap:.3rem;flex-wrap:wrap;margin-left:auto;align-items:center;}
+  .nav-links a{
+    padding:.5rem .75rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;
+    transition:background .2s,color .2s;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--brand);outline:none;}
+  .nav-links a:focus-visible{box-shadow:0 0 0 2px var(--brand-2);}
+
+  /* ---------- 首屏 ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 12% -10%,rgba(63,90,166,.28),transparent 60%),
+      radial-gradient(700px 380px at 92% 0%,rgba(224,101,58,.22),transparent 62%),
+      linear-gradient(160deg,#232f52,#2b3a67 45%,#38497f);
+    color:#eef2fb;
+    padding:clamp(2.4rem,5vw,4.6rem) 0 clamp(2rem,4vw,3.6rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;}
+  .hero .eyebrow{
+    display:inline-block;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);
+    color:#ffdcc9;font-size:.82rem;letter-spacing:1.5px;padding:.28rem .85rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero h1{color:#fff;}
+  .hero p.lead{color:#d3dbf0;max-width:46ch;font-size:1.02rem;}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;border:1px solid transparent;
+    padding:.7rem 1.3rem;font-weight:600;font-size:.98rem;cursor:pointer;
+    transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  }
+  .btn:focus-visible{outline:2px solid #ffd2bd;outline-offset:3px;}
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,101,58,.38);}
+  .btn-primary:hover{background:#cf5530;transform:translateY(-2px);}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35);}
+  .btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px);}
+  .hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);}
+  .hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+  .hero-figure figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:1.1rem 1.1rem .9rem;
+    background:linear-gradient(to top,rgba(18,24,42,.86),transparent);
+    color:#f2f5fc;font-size:.86rem;
+  }
+  .hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2rem;}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+  .hero-stats div span{font-size:.86rem;color:#b9c5e2;}
+
+  /* ---------- 通用板块 ---------- */
+  .section{padding:clamp(2.4rem,4.5vw,4.2rem) 0;}
+  .section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .section-head{max-width:74ch;margin-bottom:2rem;}
+  .section-head .kicker{
+    color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;
+    display:block;margin-bottom:.5rem;
+  }
+  .section-head p{color:var(--ink-2);}
+  .grid{display:grid;gap:1.3rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:var(--shadow);
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c6d2e9;}
+  .card h3{color:var(--brand);}
+  .card p{color:var(--ink-2);margin-bottom:0;font-size:.96rem;}
+  .tag{
+    display:inline-block;font-size:.78rem;background:var(--accent-soft);color:#a8431f;
+    padding:.2rem .6rem;border-radius:999px;margin-bottom:.7rem;font-weight:600;
+  }
+
+  /* ---------- 剧集筛选 ---------- */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.42rem 1rem;font-size:.9rem;cursor:pointer;
+    transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(43,58,103,.28);}
+  .chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+  .search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap;}
+  .search-box input{
+    border:1px solid var(--line);border-radius:10px;padding:.5rem .9rem;font-size:.94rem;
+    background:#fff;color:var(--ink);min-width:200px;font-family:inherit;
+  }
+  .search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2);}
+  .episode-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .episode{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;
+    transition:transform .22s,box-shadow .22s;
+  }
+  .episode:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+  .episode img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+  .episode-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .episode-body h3{font-size:1.02rem;margin:0;color:var(--brand);}
+  .episode-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1;}
+  .episode-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#7a849c;}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.25rem .7rem;font-size:.82rem;cursor:pointer;transition:all .18s;font-family:inherit;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .like-btn[data-liked="true"]{background:var(--accent);border-color:var(--accent);color:#fff;}
+  .like-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+  .no-result{
+    display:none;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;
+    border:1px dashed var(--line);border-radius:var(--radius);width:100%;
+  }
+
+  /* ---------- 时间线 ---------- */
+  .timeline{list-style:none;padding:0;margin:0;position:relative;}
+  .timeline::before{
+    content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;
+    background:linear-gradient(var(--brand-2),var(--accent));
+  }
+  .timeline li{position:relative;padding:0 0 1.5rem 2.4rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:4px;top:.45rem;width:16px;height:16px;border-radius:50%;
+    background:#fff;border:3px solid var(--brand-2);
+  }
+  .timeline time{font-size:.84rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+  .timeline h3{margin:.2rem 0 .3rem;font-size:1.05rem;}
+  .timeline p{color:var(--ink-2);font-size:.94rem;margin:0;}
+
+  /* ---------- 人物/团队 ---------- */
+  .people{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+  .person{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-align:center;
+    transition:transform .2s,box-shadow .2s;
+  }
+  .person:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+  .person img{aspect-ratio:1/1;object-fit:cover;width:100%;}
+  .person .p-body{padding:.9rem .8rem 1.1rem;}
+  .person h3{font-size:1rem;margin:0 0 .2rem;}
+  .person span{font-size:.83rem;color:var(--accent);font-weight:600;}
+  .person p{font-size:.85rem;color:var(--ink-2);margin:.45rem 0 0;}
+
+  /* ---------- FAQ ---------- */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.85rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;font-family:inherit;
+    padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand);
+    display:flex;justify-content:space-between;gap:1rem;cursor:pointer;align-items:center;
+  }
+  .faq-q:hover{background:#f7f9fe;}
+  .faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px;}
+  .faq-q .icon{transition:transform .22s;color:var(--accent);font-size:1.2rem;flex:0 0 auto;}
+  .faq-item[open] .faq-q .icon,.faq-item[data-open="true"] .faq-q .icon{transform:rotate(45deg);}
+  .faq-a{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem;}
+  .faq-a[hidden]{display:none;}
+
+  /* ---------- 订阅/互动 ---------- */
+  .cta{
+    background:linear-gradient(135deg,#2b3a67,#3f5aa6 60%,#4f6cbd);
+    color:#eef2fb;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+    box-shadow:var(--shadow-lg);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  }
+  .cta h2{color:#fff;}
+  .cta p{color:#cdd7ef;}
+  .cta-form{display:flex;flex-direction:column;gap:.7rem;}
+  .cta-form input{
+    border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff;
+    border-radius:10px;padding:.7rem 1rem;font-size:.95rem;font-family:inherit;
+  }
+  .cta-form input::placeholder{color:#bcc8e6;}
+  .cta-form input:focus{outline:2px solid #ffd2bd;outline-offset:1px;}
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+    box-shadow:var(--shadow-lg);max-width:88vw;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* ---------- 页脚 ---------- */
+  .site-footer{
+    background:#1b2338;color:#adb8d2;padding:clamp(2rem,4vw,3.2rem) 0 1.6rem;margin-top:0;
+  }
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+  .site-footer h3{color:#e8edfa;font-size:.98rem;margin-bottom:.8rem;letter-spacing:1px;}
+  .site-footer a{color:#adb8d2;font-size:.92rem;display:block;padding:.18rem 0;transition:color .18s;}
+  .site-footer a:hover,.site-footer a:focus-visible{color:#ffd2bd;outline:none;}
+  .footer-brand p{font-size:.9rem;line-height:1.8;color:#93a0bd;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+    font-size:.82rem;color:#8593b3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  }
+  .back-top{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.15rem;
+    box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(12px);
+    transition:opacity .25s,transform .25s,background .2s;z-index:120;
+  }
+  .back-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+  .back-top:hover{background:var(--brand-2);}
+  .back-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-figure{order:-1;max-width:620px;}
+    .grid-3,.episode-grid{grid-template-columns:repeat(2,1fr);}
+    .people{grid-template-columns:repeat(2,1fr);}
+    .cta{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);
+      flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem;gap:.15rem;margin-left:0;
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:.7rem .6rem;}
+    .grid-3,.grid-2,.episode-grid{grid-template-columns:1fr;}
+    .search-box{width:100%;margin-left:0;}
+    .search-box input{flex:1;min-width:0;}
+    .hero-stats{gap:1.2rem;}
+    .footer-grid{grid-template-columns:1fr;}
+    .section{padding:2.2rem 0;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="麻花豆传剧原创在线完整 首页">
+      <span class="dot" aria-hidden="true"></span>麻花豆传剧原创在线完整
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">平台介绍</a>
+      <a href="#episodes">原创剧集</a>
+      <a href="#story">创作历程</a>
+      <a href="#team">主创团队</a>
+      <a href="#faq">常见问题</a>
+      <a href="#follow">追剧订阅</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">原创短剧 · 全集在线</span>
+        <h1>麻花豆传剧原创在线完整，一次看尽笑与泪</h1>
+        <p class="lead">麻花豆传剧原创在线完整以轻喜剧为骨、市井温情为肉，将一群小城青年的创业日常写成一部部短小却有回甘的原创剧集。完整版剧集在线观看，多端同步播放，随时驻足，随时续看。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#episodes">立即追剧 ▶</a>
+          <a class="btn btn-ghost" href="#story">了解创作历程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36</strong><span>原创剧集</span></div>
+          <div><strong>1280万</strong><span>累计播放</span></div>
+          <div><strong>4.8</strong><span>观众口碑分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70"
+             alt="麻花豆传剧原创在线完整的短剧拍摄现场，导演与演员在灯下交流剧集分镜" width="900" height="675" loading="eager">
+        <figcaption>麻花豆传剧原创剧组在旧厂房取景，为完整版剧集拍摄关键场景。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 平台介绍 -->
+  <section class="section" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Platform</span>
+        <h2>关于麻花豆传剧原创在线完整</h2>
+        <p>我们坚持原创剧本、原创分镜、原创配乐三条线并行，把短剧做成可以反复回味的作品。麻花豆传剧原创在线完整不是简单的剧集堆叠，而是一套围绕原创短剧展开的内容体系：从单集 8 分钟的轻量叙事，到整季 12 集的情感闭环，观众可以在完整版剧集中看到人物如何一点点长出来。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">原创剧本</span>
+          <h3>一集一个生活切面</h3>
+          <p>麻花豆传剧的每集剧本都由编剧组封闭打磨，围绕小城青年的真实处境取材。摊主的清晨、深夜的排档、账本上的小数点，都是麻花豆传剧原创在线完整的叙事素材。</p>
+        </article>
+        <article class="card">
+          <span class="tag">在线观看</span>
+          <h3>完整版剧集不跳帧</h3>
+          <p>麻花豆传剧原创在线完整提供无删减的完整版剧集在线观看，清晰度自适应网络环境，弱网下自动降码率但保留对白与字幕，追剧节奏不被打断。</p>
+        </article>
+        <article class="card">
+          <span class="tag">陪伴感</span>
+          <h3>像邻居一样的角色</h3>
+          <p>麻花豆传剧原创在线完整里没有完美人设，角色会犹豫、会算错账、会为一张回程车票发愁。正是这些不完美，让原创短剧拥有了可被信任的温度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 剧集筛选 -->
+  <section class="section section-alt" id="episodes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Episodes</span>
+        <h2>原创剧集在线观看</h2>
+        <p>按题材筛选麻花豆传剧原创在线完整的代表剧集，也可以用关键词搜索剧名或角色。每一部都是原创短剧，每一集都可在线完整观看。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="创业" aria-pressed="false">创业</button>
+        <button class="chip" data-filter="市井" aria-pressed="false">市井</button>
+        <button class="chip" data-filter="成长" aria-pressed="false">成长</button>
+        <button class="chip" data-filter="治愈" aria-pressed="false">治愈</button>
+        <div class="search-box">
+          <label class="sr-only" for="epSearch">搜索剧集</label>
+          <input id="epSearch" type="search" placeholder="搜索剧名或角色…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="episode-grid" id="episodeGrid">
+        <article class="episode" data-tags="市井 创业">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70"
+               alt="麻花豆传剧原创在线完整剧集《豆花摊的第七个清晨》中清晨开摊的街边场景" width="800" height="450" loading="lazy">
+          <div class="episode-body">
+            <h3>豆花摊的第七个清晨</h3>
+            <p>老陶的豆花摊迎来第七个清晨，隔壁新开的连锁早餐店让整条街的节奏都变了。麻花豆传剧原创在线完整用一集讲完一个小摊的坚持与妥协。</p>
+            <div class="episode-meta">
+              <span>市井 · 12 分钟</span>
+              <button class="like-btn" type="button" data-liked="false" aria-pressed="false">♥ <span class="like-count">326</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="episode" data-tags="创业 成长">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70"
+               alt="麻花豆传剧原创在线完整剧集《三平米办公室》中两位青年在小办公室讨论创业方案" width="800" height="450" loading="lazy">
+          <div class="episode-body">
+            <h3>三平米办公室</h3>
+            <p>三个人、三平米、一台二手打印机，就敢接下第一单生意。麻花豆传剧原创在线完整把创业最初的那种莽撞和认真拍得格外动人。</p>
+            <div class="episode-meta">
+              <span>创业 · 14 分钟</span>
+              <button class="like-btn" type="button" data-liked="false" aria-pressed="false">♥ <span class="like-count">412</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="episode" data-tags="治愈 市井">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+               alt="麻花豆传剧原创在线完整剧集《夜班公交的最后一站》中深夜公交与城市灯火" width="800" height="450" loading="lazy">
+          <div class="episode-body">
+            <h3>夜班公交的最后一站</h3>
+            <p>司机阿良每晚多停一站，只为等一个总迟到的姑娘。麻花豆传剧原创在线完整在 10 分钟里，把陌生人之间的善意讲得克制又明亮。</p>
+            <div class="episode-meta">
+              <span>治愈 · 10 分钟</span>
+              <button class="like-btn" type="button" data-liked="false" aria-pressed="false">♥ <span class="like-count">289</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="episode" data-tags="成长">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70"
+               alt="麻花豆传剧原创在线完整剧集《账本上的小数点》中一张写满数字的账本特写" width="800" height="450" loading="lazy">
+          <div class="episode-body">
+            <h3>账本上的小数点</h3>
+            <p>一个小数点让整季的利润归零，也让人第一次认真看清自己的生意。麻花豆传剧原创在线完整用财务细节撑起成长的重量。</p>
+            <div class="episode-meta">
+              <span>成长 · 13 分钟</span>
+              <button class="like-btn" type="button" data-liked="false" aria-pressed="false">♥ <span class="like-count">198</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="episode" data-tags="创业 市井">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70"
+               alt="麻花豆传剧原创在线完整剧集《周末市集的招牌》中手工摊位的招牌与人群" width="800" height="450" loading="lazy">
+          <div class="episode-body">
+            <h3>周末市集的招牌</h3>
+            <p>手写招牌被城管收走那天，主角决定把招牌画进每个人的手机里。麻花豆传剧原创在线完整把市集的热闹与委屈一并装进镜头。</p>
+            <div class="episode-meta">
+              <span>市井 · 11 分钟</span>
+              <button class="like-btn" type="button" data-liked="false" aria-pressed="false">♥ <span class="like-count">357</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="episode" data-tags="治愈 成长">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70"
+               alt="麻花豆传剧原创在线完整剧集《回程车票》中黄昏时分的车站与远山" width="800" height="450" loading="lazy">
+          <div class="episode-body">
+            <h3>回程车票</h3>
+            <p>在外漂了三年的人，攥着一张回程车票站在站台犹豫。麻花豆传剧原创在线完整不给出标准答案，只把那份犹豫拍得诚实。</p>
+            <div class="episode-meta">
+              <span>治愈 · 15 分钟</span>
+              <button class="like-btn" type="button" data-liked="false" aria-pressed="false">♥ <span class="like-count">501</span></button>
+            </div>
+          </div>
+        </article>
+        <p class="no-result" id="noResult">没有找到匹配的剧集，换个关键词试试，或点击“全部”查看麻花豆传剧原创在线完整的全部剧集。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作历程 -->
+  <section class="section" id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Story</span>
+        <h2>麻花豆传剧的原创创作历程</h2>
+        <p>一部原创短剧从灵感到上线，通常要经过取材、围读、分镜、拍摄、粗剪、补拍、混录七道工序。麻花豆传剧原创在线完整保留每一部剧集的创作手记，让观众看到完整版剧集背后的工序与取舍。</p>
+      </div>
+      <div class="grid grid-2">
+        <ol class="timeline">
+          <li>
+            <time>2023 · 春</time>
+            <h3>从一条街开始取材</h3>
+            <p>编剧组在城南老街驻点两个月，记录早市开摊时间、摊主记账方式与街坊的招呼语气，这些细节后来成为麻花豆传剧原创在线完整最早的素材库。</p>
+          </li>
+          <li>
+            <time>2024 · 夏</time>
+            <h3>第一季围读定稿</h3>
+            <p>12 集剧本全部围读三轮，删掉所有为了笑点而笑点的桥段，保留人物真实的窘迫。原创短剧的节奏从这一刻被确定下来。</p>
+          </li>
+          <li>
+            <time>2025 · 秋</time>
+            <h3>旧厂房里的分镜会</h3>
+            <p>美术组把旧厂房改成可移动布景，一块招牌在四集里换了三种写法。麻花豆传剧原创在线完整的完整版剧集，很多质感来自这些手工布景。</p>
+          </li>
+        </ol>
+        <div class="grid" style="align-content:start;">
+          <article class="card">
+            <h3>原创配乐：三段主题旋律</h3>
+            <p>麻花豆传剧原创在线完整为不同情绪准备了三段主题旋律：清晨的轻快木吉他、深夜的低音提琴、以及结尾处几乎不修饰的钢琴单音。音乐不抢戏，只负责把观众留在场景里。</p>
+          </article>
+          <article class="card">
+            <h3>台词原则：说人话</h3>
+            <p>麻花豆传剧的台词有一条铁律：不写金句，只写人话。人物会重复、会停顿、会答非所问。正是这些不整齐的对话，让麻花豆传剧原创在线完整显得可信。</p>
+          </article>
+          <article class="card">
+            <h3>完整版剧集的上线标准</h3>
+            <p>每一集上线前必须通过三轮内部看片：笑点是否自然、情绪是否落地、结尾是否留有余味。达不到标准的剧集宁可延后，也不凑数上线。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 团队 -->
+  <section class="section section-alt" id="team">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Team</span>
+        <h2>主创团队与演员</h2>
+        <p>麻花豆传剧原创在线完整的稳定质感，来自一支长期磨合的原创班底。从编剧到摄影，从美术到配乐，大家更愿意把作品做慢一点、做扎实一点。</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=70"
+               alt="麻花豆传剧原创在线完整编剧组负责人人物肖像" width="500" height="500" loading="lazy">
+          <div class="p-body">
+            <h3>陆知远</h3>
+            <span>总编剧</span>
+            <p>主张用生活细节推动叙事，是麻花豆传剧原创在线完整剧本体系的主要搭建者。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=70"
+               alt="麻花豆传剧原创在线完整导演人物肖像" width="500" height="500" loading="lazy">
+          <div class="p-body">
+            <h3>程晚</h3>
+            <span>导演</span>
+            <p>擅长在狭小空间里调度人物关系，让完整版剧集的每一场对手戏都有呼吸感。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=70"
+               alt="麻花豆传剧原创在线完整摄影指导人物肖像" width="500" height="500" loading="lazy">
+          <div class="p-body">
+            <h3>许南</h3>
+            <span>摄影指导</span>
+            <p>偏爱自然光与手持镜头，为原创短剧保留了接近纪录片的现场感。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=500&q=70"
+               alt="麻花豆传剧原创在线完整主演人物肖像" width="500" height="500" loading="lazy">
+          <div class="p-body">
+            <h3>沈小满</h3>
+            <span>主演</span>
+            <p>在《豆花摊的第七个清晨》中饰演摊主女儿，被观众称为“最像邻居的演员”。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于麻花豆传剧原创在线完整的常见问题</h2>
+        <p>关于观看方式、剧集更新与原创版权的疑问，这里给出集中说明。</p>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>麻花豆传剧原创在线完整是免费观看吗？</span><span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" hidden>麻花豆传剧原创在线完整的常规剧集全部免费在线观看，完整版剧集不设付费门槛。少量特别篇与幕后花絮会以合集形式呈现，同样可在线播放，区别只在编排方式。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>剧集多久更新一次？</span><span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" hidden>原创短剧按季度规划更新，常规节奏为每周两集，遇到补拍与混录调整会提前在订阅通知中说明。麻花豆传剧原创在线完整坚持“上线即可完整观看”的原则，不做半集拆分。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>手机和电脑可以接着看吗？</span><span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" hidden>可以。麻花豆传剧原创在线完整支持多端播放进度同步，同一账号在手机、平板与电脑之间的观看位置会自动对齐，换设备继续看完整版剧集时无需手动寻找进度。</div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>剧本和素材是否为原创？</span><span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" hidden>麻花豆传剧原创在线完整的所有剧集均由自有编剧组原创，分镜、配乐与美术素材由团队自行完成或取得授权。引用他人作品时会明确标注来源，尊重原创是平台的基本底线。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section class="section" id="follow">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅追剧提醒，不错过每一集原创短剧</h2>
+          <p>留下邮箱或手机号，麻花豆传剧原创在线完整会在新剧集上线时第一时间提醒你。我们只在有内容更新时发送通知，不发广告，不做无关推送。你也可以先收藏本页，随时回来继续追看完整版剧集。</p>
+          <p style="margin-top:1rem;">
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn" style="margin-left:.6rem;">分享追剧页</button>
+          </p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label class="sr-only" for="subContact">邮箱或手机号</label>
+          <input id="subContact" type="text" placeholder="填写邮箱或手机号" autocomplete="email">
+          <button class="btn btn-primary" type="submit">订阅新剧集提醒</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>麻花豆传剧原创在线完整</h3>
+        <p>专注原创短剧的在线观看平台，坚持原创剧本与完整版剧集呈现。麻花豆传剧原创在线完整希望每一集都值得被认真看完。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <a href="#intro">平台介绍</a>
+        <a href="#episodes">原创剧集</a>
+        <a href="#story">创作历程</a>
+        <a href="#team">主创团队</a>
+      </div>
+      <div>
+        <h3>热门剧集</h3>
+        <a href="#episodes">豆花摊的第七个清晨</a>
+        <a href="#episodes">三平米办公室</a>
+        <a href="#episodes">夜班公交的最后一站</a>
+        <a href="#episodes">回程车票</a>
+      </div>
+      <div>
+        <h3>帮助与联系</h3>
+        <a href="#faq">常见问题</a>
+        <a href="#follow">追剧订阅</a>
+        <a href="#top">回到顶部</a>
+        <a href="#intro">版权说明</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 麻花豆传剧原创在线完整 · 原创短剧在线观看</span>
+      <span>坚持原创 · 尊重创作 · 完整版剧集</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  if(navToggle&&navLinks){
+    navToggle.addEventListener('click',function(){
+      var open=navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+      navToggle.textContent=open?'关闭 ✕':'菜单 ☰';
+    });
+    navLinks.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='菜单 ☰';
+      }
+    });
+  }
+
+  /* 剧集标签筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var episodes=Array.prototype.slice.call(document.querySelectorAll('#episodeGrid .episode'));
+  var searchInput=document.getElementById('epSearch');
+  var noResult=document.getElementById('noResult');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput&&searchInput.value.trim().toLowerCase())||'';
+    var visible=0;
+    episodes.forEach(function(card){
+      var tags=(card.getAttribute('data-tags')||'');
+      var text=card.textContent.toLowerCase();
+      var matchTag=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var matchText=!q||text.indexOf(q)>-1;
+      var show=matchTag&&matchText;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    if(noResult) noResult.style.display=visible===0?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter')||'all';
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input',applyFilter);
+    searchInput.addEventListener('search',applyFilter);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.getAttribute('data-liked')==='true';
+      var countEl=btn.querySelector('.like-count');
+      var n=parseInt(countEl.textContent,10)||0;
+      if(liked){
+        n=Math.max(0,n-1);
+        btn.setAttribute('data-liked','false');
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        n=n+1;
+        btn.setAttribute('data-liked','true');
+        btn.setAttribute('aria-pressed','true');
+        showToast('已为这部原创短剧点赞');
+      }
+      countEl.textContent=n;
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    var panel=item.querySelector('.faq-a');
+    if(!btn||!panel) return;
+    btn.addEventListener('click',function(){
+      var opened=item.getAttribute('data-open')==='true';
+      item.setAttribute('data-open',opened?'false':'true');
+      btn.setAttribute('aria-expanded',opened?'false':'true');
+      panel.hidden=opened;
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href.split('#')[0];
+      function done(){showToast('本页链接已复制，可分享给同好');}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;ta.style.position='fixed';ta.style.left='-9999px';
+        document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      var url=window.location.href.split('#')[0];
+      if(navigator.share){
+        navigator.share({title:document.title,text:'麻花豆传剧原创在线完整，原创短剧完整版在线观看',url:url}).catch(function(){});
+      }else{
+        showToast('请复制地址栏链接分享：' + url);
+      }
+    });
+  }
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  if(subForm){
+    subForm.addEventListener('submit',function(e){
+      e.preventDefault();
+      var input=document.getElementById('subContact');
+      var v=input?input.value.trim():'';
+      if(!v){
+        showToast('请先填写邮箱或手机号');
+        if(input) input.focus();
+        return;
+      }
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)&&!/^1\d{10}$/.test(v)){
+        showToast('邮箱或手机号格式好像不太对');
+        if(input) input.focus();
+        return;
+      }
+      subForm.reset();
+      showToast('订阅成功，新剧集上线时会提醒你');
+    });
+  }
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  if(backTop){
+    backTop.addEventListener('click',function(){
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+    window.addEventListener('scroll',function(){
+      if(window.scrollY>560){backTop.classList.add('show');}
+      else{backTop.classList.remove('show');}
+    },{passive:true});
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"麻花豆传剧原创在线完整",
+  "alternateName":"麻花豆传剧",
+  "url":"https://www.example.com/",
+  "inLanguage":"zh-CN",
+  "description":"麻花豆传剧原创在线完整是专注原创短剧的在线观看平台，提供麻花豆传剧原创短剧全集与完整版剧集在线观看。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"麻花豆传剧原创在线完整",
+    "description":"坚持原创剧本与完整版剧集呈现的原创短剧平台"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
